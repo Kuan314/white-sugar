@@ -1,12 +1,16 @@
-import React, {useEffect, useRef, useState} from "react";
+import React, {useEffect, useState} from "react";
 import styled from 'styled-components';
 import Type from "../data/Type.json";
 
 const Bar = styled.div`
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  height: max-content;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
   position: sticky;
   top: 0;
   background-color: #faf6ef;
@@ -37,32 +41,6 @@ const TypeText = styled.div`
 
 const NavBar = () => {
   const [selectedType, setSelectedType] = useState(0);
-  const barRef = useRef(null);
-  const [barHeight, setBarHeight] = useState(300);
-
-  // The bar wraps into several rows, so its height changes with the screen
-  // width. Measure it and expose it as --nav-height so section titles can
-  // scroll clear of the sticky bar, and so the scroll-spy knows where the
-  // bar ends.
-  useEffect(() => {
-    if (typeof window === "undefined" || !barRef.current) {
-      return;
-    }
-    const updateHeight = () => {
-      const h = barRef.current.offsetHeight;
-      if (h) {
-        setBarHeight(h);
-        document.documentElement.style.setProperty("--nav-height", `${h}px`);
-      }
-    };
-    updateHeight();
-    if (!("ResizeObserver" in window)) {
-      return;
-    }
-    const resizeObserver = new ResizeObserver(updateHeight);
-    resizeObserver.observe(barRef.current);
-    return () => resizeObserver.disconnect();
-  }, []);
 
   useEffect(() => {
     if (typeof window === "undefined" || !("IntersectionObserver" in window)) {
@@ -85,18 +63,18 @@ const NavBar = () => {
           }
         });
       },
-      { rootMargin: `-${barHeight}px 0px -70% 0px` }
+      { rootMargin: "-70px 0px -70% 0px" }
     );
     sections.forEach((section) => observer.observe(section));
     return () => observer.disconnect();
-  }, [barHeight]);
+  }, []);
 
   const handleClicked = (type) => {
     setSelectedType(() => type);
   }
 
   return (
-    <Bar ref={barRef}>
+    <Bar>
       {Type.map(((value, index) => {
         const { name, englishName } = value;
         return (

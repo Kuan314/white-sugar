@@ -19,7 +19,7 @@ const Title = styled.div`
   font-weight: 700;
   color: #222;
   padding: 16px 16px 4px;
-  scroll-margin-top: var(--nav-height, 300px);
+  scroll-margin-top: 64px;
 `;
 const Card = styled.div`
   background-color: #fff;
