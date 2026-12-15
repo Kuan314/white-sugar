@@ -3,52 +3,54 @@ import { AiOutlineClose } from "react-icons/ai";
 import styled from "styled-components";
 
 const Outline = styled.div`
-  display: block;
-  position: absolute;
+  display: flex;
+  align-items: flex-end;
+  position: fixed;
   background-color: rgb(0,0,0,0.5);
   top: 0;
   left: 0;
   width: 100%;
-  height: 100vh;
-  z-index: 20;
+  height: 100%;
+  z-index: 50;
   overflow: hidden;
 `;
 const InfoBox = styled.div`
   position: relative;
   background-color: #fff;
-  margin: 10%;
-  width: 80%;
-  max-height: 80%;
-  border-radius: 5px;
+  width: 100%;
+  max-height: 75vh;
+  overflow-y: auto;
+  border-radius: 16px 16px 0 0;
+  padding: 12px 16px 24px;
 `;
 const Header = styled.div`
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 1.8em;
-  font-weight: 500;
-  margin-bottom: 2px;
+  font-size: 1.3em;
+  font-weight: 700;
+  margin-bottom: 8px;
 `;
 const CloseBox = styled.div`
   position: absolute;
-  top: 1%;
-  right: 1%;
+  top: 12px;
+  right: 12px;
   cursor: pointer;
 `;
 const ShowAvailable = styled.div`
-  font-size: 1.5em;
-  border-top: 1px solid #999;
+  font-size: 1em;
+  border-top: 1px solid #eee;
   display: flex;
   justify-content: space-between;
-  padding: 2px 1%;
+  padding: 10px 4px;
   color: #000;
 `;
 const ShowUnavailable = styled.div`
-  font-size: 1.5em;
-  border-top: 1px solid #999;
+  font-size: 1em;
+  border-top: 1px solid #eee;
   display: flex;
   justify-content: space-between;
-  padding: 2px 1%;
+  padding: 10px 4px;
   color: rgb(0, 0, 0, 0.4);
 `;
 const PriceBox = styled.div`
@@ -57,7 +59,7 @@ const PriceBox = styled.div`
   justify-content: space-between;
 `;
 const BoldText = styled.div`
-  font-weight: 900;
+  font-weight: 700;
 `;
 
 const ShowingDetails = ({ Title, Details, Visible }) => {

@@ -7,34 +7,67 @@ const Bar = styled.div`
   height: max-content;
   position: sticky;
   top: 0;
-  border-radius: 5px;
-  background-color: #F46B36;
-  overflow-y: auto;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+  overflow-x: auto;
   z-index: 20;
-  font-weight: 900;
-
-  :hover {  
-    background-color: #e8e9eb;
+  padding: 6px 4px;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
   }
 `;
 const TypeLink = styled.a`
-  border-radius: 5px;
-  font-size: 1.3em;
-  color: black;
+  border-radius: 999px;
+  font-size: 0.95em;
+  font-weight: 600;
+  color: #555;
+  background-color: #f3ede3;
   text-decoration: none;
-  margin: 0 5px;
-  padding: 2px;
+  margin: 0 3px;
+  padding: 6px 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  &.active {
+    background-color: #e8590c;
+    color: #fff;
+  }
 `;
 const TypeText = styled.div`
   width: max-content;
+  text-align: center;
+  line-height: 1.3;
 `;
 
 const NavBar = () => {
   const [selectedType, setSelectedType] = useState(0);
 
   useEffect(() => {
-    console.log(selectedType);
-  })
+    if (typeof window === "undefined" || !("IntersectionObserver" in window)) {
+      return;
+    }
+    const sections = Type
+      .map((value) => document.getElementById(value.englishName))
+      .filter(Boolean);
+    if (sections.length === 0) {
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const idx = Type.findIndex((value) => value.englishName === entry.target.id);
+            if (idx !== -1) {
+              setSelectedType(idx);
+            }
+          }
+        });
+      },
+      { rootMargin: "-70px 0px -70% 0px" }
+    );
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
 
   const handleClicked = (type) => {
     setSelectedType(() => type);
@@ -45,7 +78,12 @@ const NavBar = () => {
       {Type.map(((value, index) => {
         const { name, englishName } = value;
         return (
-          <TypeLink key={englishName} href={`#${englishName}`} onClick={() => handleClicked(index)}>
+          <TypeLink
+            key={englishName}
+            href={`#${englishName}`}
+            onClick={() => handleClicked(index)}
+            className={selectedType === index ? "active" : ""}
+          >
             <TypeText>
               {name}
               <br />

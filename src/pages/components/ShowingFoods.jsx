@@ -5,58 +5,73 @@ import Loading from "./Loading";
 // import ShowingFoodPhoto from "./ShowingFoodPhoto";
 
 const Box = styled.div`
-  font-size: 1.5em;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding: 8px 12px;
 
-  @media only screen and (min-width: 768px) {
-    display: grid;
-    grid-template-columns: 49% 49%;
-    justify-content: space-between;
+  @media only screen and (min-width: 375px) {
+    grid-template-columns: 1fr 1fr;
   }
 `;
 const Title = styled.div`
-  border-radius: 5px;
-  font-size: 1.8em;
-  background-color: #e8e9eb;
-  padding: 2px;
+  font-size: 1.3em;
+  font-weight: 700;
+  color: #222;
+  padding: 16px 16px 4px;
+  scroll-margin-top: 64px;
 `;
-const ShowAvailable = styled.div`
-  width: 90%;
-  border: 1px solid black;
-  border-radius: 5px;
-  margin: 2px 0;
+const Card = styled.div`
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  position: relative;
+`;
+const ShowAvailable = styled(Card)`
   cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: end;
-  justify-self: center;
 `;
-const ShowUnavailable = styled.div`
-  width: 90%;
-  border: 1px solid black;
-  border-radius: 5px;
-  margin: 2px 0;
-  opacity: 0.4;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: end;
-  justify-self: center;
+const ShowUnavailable = styled(Card)`
+  opacity: 0.45;
+`;
+const SoldOutBadge = styled.div`
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: #999;
+  color: #fff;
+  font-size: 0.75em;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 2px 8px;
+  z-index: 1;
 `;
 const NameText = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
+  text-align: center;
+  padding: 6px 8px 2px;
+  font-size: 0.95em;
 `;
 const ChineseName = styled.span`
-  font-weight: 900;
+  font-weight: 700;
+`;
+const EnglishNameText = styled.span`
+  font-size: 0.85em;
+  color: #888;
 `;
 const PriceText = styled.div`
   align-self: start;
-  margin-left: 5%;
+  margin-left: 10px;
+  padding-bottom: 8px;
+  font-size: 0.95em;
+  font-weight: 700;
+  color: #e8590c;
 `;
 
 const ShowingFoodPhoto = lazy(() => import("./ShowingFoodPhoto"));
@@ -86,27 +101,30 @@ const ShowingFoods = ({ Name, EnglishName, Foods }) => {
           return (
             <ShowAvailable key={selectInfo} onClick={() => handleFoodSelected(selectInfo, SelectInfo)}>
               <Suspense fallback={<Loading />}>
-                <ShowingFoodPhoto englishName={EnglishName} imageName={selectInfoEnglish} />
+                <ShowingFoodPhoto englishName={EnglishName} imageName={selectInfoEnglish} label={selectInfo} />
               </Suspense>
               <NameText>
-                <ChineseName>{selectInfo}</ChineseName> {selectInfoEnglish}
+                <ChineseName>{selectInfo}</ChineseName>
+                <EnglishNameText>{selectInfoEnglish}</EnglishNameText>
               </NameText>
               <PriceText>
-                RM {price}++  
+                RM {price}
               </PriceText>
             </ShowAvailable>
           );
         } else {
           return (
             <ShowUnavailable key={selectInfo}>
+              <SoldOutBadge>暂时没货</SoldOutBadge>
               <Suspense fallback={<Loading />}>
-                <ShowingFoodPhoto imageName={selectInfoEnglish} />
+                <ShowingFoodPhoto imageName={selectInfoEnglish} label={selectInfo} />
               </Suspense>
               <NameText>
-                <ChineseName>{selectInfo}</ChineseName> {selectInfoEnglish}
+                <ChineseName>{selectInfo}</ChineseName>
+                <EnglishNameText>{selectInfoEnglish}</EnglishNameText>
               </NameText>
               <PriceText>
-                RM {price}++  
+                RM {price}
               </PriceText>
             </ShowUnavailable>
           );

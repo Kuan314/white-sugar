@@ -3,20 +3,25 @@ import { GatsbyImage } from "gatsby-plugin-image";
 import React, { useMemo } from "react";
 import styled from "styled-components";
 
-// const ImageBox = styled.img`
-//   border-radius: 40px;
-//   height: 10rem;
-//   margin: 2px 10%;
-
-//   @media only screen and (min-width: 768px) {
-//     border-radius: 20px;
-//   }
-// `;
 const ImageBox = styled.div`
   margin: 2px 0;
+  width: 100%;
+`;
+const Placeholder = styled.div`
+  background-color: #f3e9d7;
+  color: #8a6d3b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 110px;
+  width: 100%;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 8px;
 `;
 
-const ShowingFoodPhoto = ({ englishName, imageName }) => {
+const ShowingFoodPhoto = ({ englishName, imageName, label }) => {
   const data = useStaticQuery(graphql`
     query {
       allFile {
@@ -34,24 +39,15 @@ const ShowingFoodPhoto = ({ englishName, imageName }) => {
     data.allFile.nodes.find(({ name }) => imageName === name)
   , [data, imageName]);
 
-  if (!match) return null;
+  if (!match) {
+    return <Placeholder>{label || imageName}</Placeholder>;
+  }
 
   return (
     <ImageBox>
       <GatsbyImage image={match.childImageSharp.gatsbyImageData} />
     </ImageBox>
   )
-
-  // try {
-  //   const image = require(`../img/${englishName}/${imageName}.jpg`);
-  //   return (
-  //     <ImageBox src={image.default} />
-  //   )
-  // }
-  // catch {
-  //   return null;
-  // }
-
 }
 
 export default ShowingFoodPhoto;

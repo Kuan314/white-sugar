@@ -32,6 +32,7 @@ const IndexPage = () => {
   return (
     <Layout>
       <Info>
+        <ShowingFoods Name={"鸡肉"} EnglishName={"Chicken"} Foods={chicken} />
         <ShowingFish />
         <ShowingFoods Name={"鱼片"} EnglishName={"Fish Slice"} Foods={fishSlice} />
         <ShowingFoods Name={"鱼头"} EnglishName={"Fish Head"} Foods={fishHead} />
@@ -41,7 +42,6 @@ const IndexPage = () => {
         <ShowingFoods Name={"软壳蟹"} EnglishName={"Soft Shell Crab"} Foods={softShellCrab} />
         <ShowingFoods Name={"鸭类"} EnglishName={"Duck"} Foods={duck} />
         <ShowingFoods Name={"田鸡"} EnglishName={"Frog"} Foods={frog} />
-        <ShowingFoods Name={"鸡肉"} EnglishName={"Chicken"} Foods={chicken} />
         <ShowingFoods Name={"猪肉"} EnglishName={"Pork"} Foods={pork} />
         <ShowingFoods Name={"蛋"} EnglishName={"Egg"} Foods={egg} />
         <ShowingFoods Name={"豆腐"} EnglishName={"Homemade Tofu"} Foods={homemadeTofu} />
@@ -60,4 +60,9 @@ const IndexPage = () => {
 
 export default IndexPage;
 
-export const Head = () => <title>White Sugar Restaurant Menu</title>
+export const Head = () => (
+  <>
+    <title>White Sugar Restaurant Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  </>
+)
