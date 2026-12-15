@@ -2,17 +2,17 @@
   {
     "selectInfo": "炸苏东",
     "selectInfoEnglish": "Fried Sotong",
-    "price": 18,
+    "price": 20,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "小 Small",
-        "price": 18,
+        "price": 20,
         "available": true
       },
       {
         "selectInfo": "大 Big",
-        "price": 24,
+        "price": 30,
         "available": true
       }
     ]
@@ -20,17 +20,17 @@
   {
     "selectInfo": "咖喱粉苏东",
     "selectInfoEnglish": "Curry Powder Sotong",
-    "price": 18,
+    "price": 20,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "小 Small",
-        "price": 18,
+        "price": 20,
         "available": true
       },
       {
         "selectInfo": "大 Big",
-        "price": 24,
+        "price": 30,
         "available": true
       }
     ]
@@ -38,17 +38,17 @@
   {
     "selectInfo": "宫保苏东",
     "selectInfoEnglish": "Dry Chili Sotong",
-    "price": 18,
+    "price": 20,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "小 Small",
-        "price": 18,
+        "price": 20,
         "available": true
       },
       {
         "selectInfo": "大 Big",
-        "price": 24,
+        "price": 30,
         "available": true
       }
     ]
@@ -56,17 +56,17 @@
   {
     "selectInfo": "叁峇苏东",
     "selectInfoEnglish": "Sambal Sotong",
-    "price": 18,
+    "price": 20,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "小 Small",
-        "price": 18,
+        "price": 20,
         "available": true
       },
       {
         "selectInfo": "大 Big",
-        "price": 24,
+        "price": 30,
         "available": true
       }
     ]
@@ -74,17 +74,17 @@
   {
     "selectInfo": "叁峇苏东虾",
     "selectInfoEnglish": "Sambal Sotong + Shrimp",
-    "price": 18,
+    "price": 20,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "小 Small",
-        "price": 18,
+        "price": 20,
         "available": true
       },
       {
         "selectInfo": "大 Big",
-        "price": 24,
+        "price": 30,
         "available": true
       }
     ]
@@ -92,17 +92,17 @@
   {
     "selectInfo": "咖喱苏东",
     "selectInfoEnglish": "Curry Sotong",
-    "price": 18,
+    "price": 20,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "小 Small",
-        "price": 18,
+        "price": 20,
         "available": true
       },
       {
         "selectInfo": "大 Big",
-        "price": 24,
+        "price": 30,
         "available": true
       }
     ]
@@ -110,17 +110,17 @@
   {
     "selectInfo": "冬炎苏东",
     "selectInfoEnglish": "Tomyam Sotong",
-    "price": 18,
+    "price": 20,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "小 Small",
-        "price": 18,
+        "price": 20,
         "available": true
       },
       {
         "selectInfo": "大 Big",
-        "price": 24,
+        "price": 30,
         "available": true
       }
     ]

@@ -2,17 +2,17 @@
   {
     "selectInfo": "百花鸡",
     "selectInfoEnglish": "Bai Hua Chicken",
-    "price": 24,
+    "price": 26,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "半只 Half",
-        "price": 24,
+        "price": 26,
         "available": true
       },
       {
         "selectInfo": "一只 Whole",
-        "price": 48,
+        "price": 52,
         "available": true
       }
     ]

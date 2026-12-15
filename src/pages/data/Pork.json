@@ -92,12 +92,12 @@
   {
     "selectInfo": "暹猪手",
     "selectInfoEnglish": "Fried Thai Style Pork Knuckle",
-    "price": 35,
+    "price": 38,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "半支 Half",
-        "price": 35,
+        "price": 38,
         "available": true
       }
     ]
@@ -105,12 +105,12 @@
   {
     "selectInfo": "红烧猪手",
     "selectInfoEnglish": "Braised Pork Knuckle",
-    "price": 35,
+    "price": 38,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "半支 Half",
-        "price": 35,
+        "price": 38,
         "available": true
       }
     ]
@@ -136,12 +136,12 @@
   {
     "selectInfo": "梅菜扣肉",
     "selectInfoEnglish": "Braised Pork with Preserved Vegetables",
-    "price": 14,
+    "price": 16,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 14,
+        "price": 16,
         "available": true
       }
     ]
@@ -149,12 +149,12 @@
   {
     "selectInfo": "芋头扣肉",
     "selectInfoEnglish": "Braised Pork with Taro",
-    "price": 16,
+    "price": 18,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 16,
+        "price": 18,
         "available": true
       }
     ]

@@ -440,7 +440,33 @@
   {
     "name": "青龙菜",
     "nameEnglish": "",
-    "price": 10,
+    "price": 12,
+    "available": false,
+    "SelectInfo": {
+      "methods": [
+        {
+          "selectMethod": "炒杂", 
+          "available": true
+        }
+      ],
+      "prices": [
+        {
+          "selectInfo": "小 Small",
+          "price": 12,
+          "available": true
+        },
+        {
+          "selectInfo": "大 Big",
+          "price": 18,
+          "available": true
+        }
+      ]
+    }
+  },
+  {
+    "name": "苋菜",
+    "nameEnglish": "",
+    "price": 12,
     "available": true,
     "SelectInfo": {
       "methods": [
@@ -452,12 +478,12 @@
       "prices": [
         {
           "selectInfo": "小 Small",
-          "price": 10,
+          "price": 12,
           "available": true
         },
         {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 18,
           "available": true
         }
       ]

@@ -2,12 +2,12 @@
   {
     "selectInfo": "咕咾肉饭",
     "selectInfoEnglish": "Sweet Sour Pork Rice",
-    "price": 8,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 8,
+        "price": 10,
         "available": true
       }
     ]
@@ -15,12 +15,12 @@
   {
     "selectInfo": "排骨王饭",
     "selectInfoEnglish": "Pork Rib King Rice",
-    "price": 8,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 8,
+        "price": 10,
         "available": true
       }
     ]
@@ -28,12 +28,12 @@
   {
     "selectInfo": "姜丝肉饭",
     "selectInfoEnglish": "Fried Pork with Ginger Rice",
-    "price": 8,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 8,
+        "price": 10,
         "available": true
       }
     ]
@@ -41,12 +41,12 @@
   {
     "selectInfo": "宫保鸡肉饭",
     "selectInfoEnglish": "Dry Chili Chicken Rice",
-    "price": 8,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 8,
+        "price": 10,
         "available": true
       }
     ]
@@ -54,12 +54,12 @@
   {
     "selectInfo": "姜葱鸡肉饭",
     "selectInfoEnglish": "Ginger Onion Chicken Rice",
-    "price": 8,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 8,
+        "price": 10,
         "available": true
       }
     ]
@@ -67,12 +67,12 @@
   {
     "selectInfo": "金香鸡肉饭",
     "selectInfoEnglish": "Kam Heong Chicken Rice",
-    "price": 8,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 8,
+        "price": 10,
         "available": true
       }
     ]
@@ -80,12 +80,12 @@
   {
     "selectInfo": "香辣鸡肉饭",
     "selectInfoEnglish": "Spicy Chicken Rice",
-    "price": 8,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 8,
+        "price": 10,
         "available": true
       }
     ]
@@ -93,12 +93,12 @@
   {
     "selectInfo": "参峇鸡肉饭",
     "selectInfoEnglish": "Spicy Chicken Rice",
-    "price": 8,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 8,
+        "price": 10,
         "available": true
       }
     ]
@@ -106,12 +106,12 @@
   {
     "selectInfo": "姜葱鱼肉饭",
     "selectInfoEnglish": "Ginger Onion Fish Slice Rice",
-    "price": 9,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 9,
+        "price": 10,
         "available": true
       }
     ]
@@ -119,12 +119,12 @@
   {
     "selectInfo": "宫保鱼肉饭",
     "selectInfoEnglish": "Dry Chili Fish Slice Rice",
-    "price": 9,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 9,
+        "price": 10,
         "available": true
       }
     ]
@@ -132,12 +132,12 @@
   {
     "selectInfo": "金香鱼肉饭",
     "selectInfoEnglish": "Kam Heong Fish Slice Rice",
-    "price": 9,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 9,
+        "price": 10,
         "available": true
       }
     ]
@@ -145,12 +145,12 @@
   {
     "selectInfo": "香辣鱼肉饭",
     "selectInfoEnglish": "Spicy Fish Slice Rice",
-    "price": 9,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 9,
+        "price": 10,
         "available": true
       }
     ]
@@ -158,12 +158,12 @@
   {
     "selectInfo": "参峇鱼肉饭",
     "selectInfoEnglish": "Ginger Onion Fish Slice Rice",
-    "price": 9,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 9,
+        "price": 10,
         "available": true
       }
     ]
@@ -171,12 +171,12 @@
   {
     "selectInfo": "宫保虾姑肉饭",
     "selectInfoEnglish": "Dry Chili Mantis Prawn Rice",
-    "price": 9,
+    "price": 10,
     "available": true,
     "SelectInfo": [
       {
         "selectInfo": "一份 A Set",
-        "price": 9,
+        "price": 10,
         "available": true
       }
     ]
