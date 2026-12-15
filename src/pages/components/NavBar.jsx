@@ -1,21 +1,17 @@
-import React, {useEffect, useState} from "react";
+import React, {useEffect, useRef, useState} from "react";
 import styled from 'styled-components';
 import Type from "../data/Type.json";
 
 const Bar = styled.div`
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   height: max-content;
   position: sticky;
   top: 0;
-  background-color: #fff;
-  border-bottom: 1px solid #eee;
-  overflow-x: auto;
+  background-color: #faf6ef;
   z-index: 20;
-  padding: 6px 4px;
-  scrollbar-width: none;
-  &::-webkit-scrollbar {
-    display: none;
-  }
+  padding: 6px 5px;
 `;
 const TypeLink = styled.a`
   border-radius: 999px;
@@ -24,7 +20,7 @@ const TypeLink = styled.a`
   color: #555;
   background-color: #f3ede3;
   text-decoration: none;
-  margin: 0 3px;
+  margin: 3px;
   padding: 6px 12px;
   white-space: nowrap;
   flex-shrink: 0;
@@ -41,6 +37,32 @@ const TypeText = styled.div`
 
 const NavBar = () => {
   const [selectedType, setSelectedType] = useState(0);
+  const barRef = useRef(null);
+  const [barHeight, setBarHeight] = useState(300);
+
+  // The bar wraps into several rows, so its height changes with the screen
+  // width. Measure it and expose it as --nav-height so section titles can
+  // scroll clear of the sticky bar, and so the scroll-spy knows where the
+  // bar ends.
+  useEffect(() => {
+    if (typeof window === "undefined" || !barRef.current) {
+      return;
+    }
+    const updateHeight = () => {
+      const h = barRef.current.offsetHeight;
+      if (h) {
+        setBarHeight(h);
+        document.documentElement.style.setProperty("--nav-height", `${h}px`);
+      }
+    };
+    updateHeight();
+    if (!("ResizeObserver" in window)) {
+      return;
+    }
+    const resizeObserver = new ResizeObserver(updateHeight);
+    resizeObserver.observe(barRef.current);
+    return () => resizeObserver.disconnect();
+  }, []);
 
   useEffect(() => {
     if (typeof window === "undefined" || !("IntersectionObserver" in window)) {
@@ -63,18 +85,18 @@ const NavBar = () => {
           }
         });
       },
-      { rootMargin: "-70px 0px -70% 0px" }
+      { rootMargin: `-${barHeight}px 0px -70% 0px` }
     );
     sections.forEach((section) => observer.observe(section));
     return () => observer.disconnect();
-  }, []);
+  }, [barHeight]);
 
   const handleClicked = (type) => {
     setSelectedType(() => type);
   }
 
   return (
-    <Bar>
+    <Bar ref={barRef}>
       {Type.map(((value, index) => {
         const { name, englishName } = value;
         return (

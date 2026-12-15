@@ -6,7 +6,7 @@ import ShowingFoods from "./components/ShowingFoods";
 import Layout from "./components/Layout";
 
 const Info = styled.div`
-  overflow-x: auto;
+  overflow-x: hidden;
 `;
 
 const IndexPage = () => {
