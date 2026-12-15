@@ -5,7 +5,7 @@ import styled from "styled-components";
 
 const ImageBox = styled.div`
   margin: 2px 0;
-  width: 100%;
+  // width: 100%;
 `;
 const Placeholder = styled.div`
   background-color: #f3e9d7;
