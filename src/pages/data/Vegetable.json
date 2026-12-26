@@ -26,13 +26,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -65,13 +60,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -108,13 +98,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -151,13 +136,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -186,13 +166,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -225,13 +200,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -256,13 +226,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -295,13 +260,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -360,13 +320,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -395,13 +350,8 @@
           "available": true
         },
         {
-          "selectInfo": "中 Medium",
-          "price": 12,
-          "available": true
-        },
-      {
           "selectInfo": "大 Big",
-          "price": 16,
+          "price": 15,
           "available": true
         }
       ]
@@ -465,7 +415,7 @@
   },
   {
     "name": "苋菜",
-    "nameEnglish": "",
+    "nameEnglish": "Amaranth",
     "price": 12,
     "available": true,
     "SelectInfo": {
